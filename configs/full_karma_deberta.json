@@ -1,0 +1,13 @@
+{
+  "model_name": "microsoft/deberta-v3-base",
+  "epochs": 3,
+  "batch_size": 8,
+  "lr": 2e-05,
+  "max_length": 512,
+  "lambda_reg": 0.5,
+  "lambda_evd": 0.3,
+  "lambda_rel": 1.0,
+  "lambda_ctr": 0.2,
+  "lambda_cal": 0.1,
+  "seed": 42
+}
